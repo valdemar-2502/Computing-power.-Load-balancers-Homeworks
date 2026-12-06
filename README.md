@@ -52,6 +52,15 @@
 ![Load balancers](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/screenshots/14.png)
 ![Load balancers](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/screenshots/15.png)
 
+## Манифесты:
+
+[main.tf](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/main.tf)
+
+[variables.tf](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/variables.tf)
+
+[load-balancer.tf](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/load-balancer.tf)
+
+[terraform.tfvars](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/terraform.tfvars)
 
 4. (дополнительно)* Создать Application Load Balancer с использованием Instance group и проверкой состояния.
 
