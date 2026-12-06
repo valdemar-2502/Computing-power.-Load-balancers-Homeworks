@@ -17,20 +17,53 @@
  - Создать бакет в Object Storage с произвольным именем (например, _имя_студента_дата_).
  - Положить в бакет файл с картинкой.
  - Сделать файл доступным из интернета.
- 
+
+ ## Решение:
+
+![Load balancers](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/screenshots/01.png)
+![Load balancers](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/screenshots/02.png)
+![Load balancers](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/screenshots/03.png)
+![Load balancers](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/screenshots/04.png)
+![Load balancers](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/screenshots/05.png)
+![Load balancers](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/screenshots/11.png)
+![Load balancers](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/screenshots/12.png)
 2. Создать группу ВМ в public подсети фиксированного размера с шаблоном LAMP и веб-страницей, содержащей ссылку на картинку из бакета:
 
  - Создать Instance Group с тремя ВМ и шаблоном LAMP. Для LAMP рекомендуется использовать `image_id = fd827b91d99psvq5fjit`.
  - Для создания стартовой веб-страницы рекомендуется использовать раздел `user_data` в [meta_data](https://cloud.yandex.ru/docs/compute/concepts/vm-metadata).
  - Разместить в стартовой веб-странице шаблонной ВМ ссылку на картинку из бакета.
  - Настроить проверку состояния ВМ.
- 
+ ## Решение:
+
+![Load balancers](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/screenshots/06.png)
+![Load balancers](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/screenshots/07.png)
+![Load balancers](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/screenshots/08.png)
+
 3. Подключить группу к сетевому балансировщику:
 
  - Создать сетевой балансировщик.
  - Проверить работоспособность, удалив одну или несколько ВМ.
+
+## Решение:
+
+![Load balancers](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/screenshots/09.png)
+![Load balancers](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/screenshots/10.png)
+![Load balancers](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/screenshots/13.png)
+![Load balancers](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/screenshots/14.png)
+![Load balancers](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/screenshots/15.png)
+
+
 4. (дополнительно)* Создать Application Load Balancer с использованием Instance group и проверкой состояния.
 
+## Решение:
+
+![Load balancers](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/screenshots/16.png)
+![Load balancers](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/screenshots/17.png)
+![Load balancers](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/screenshots/18.png)
+![Load balancers](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/screenshots/19.png)
+![Load balancers](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/screenshots/20.png)
+![Load balancers](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/screenshots/21.png)
+![Load balancers](https://github.com/valdemar-2502/Computing-power.-Load-balancers-Homeworks/blob/main/screenshots/22.png)
 Полезные документы:
 
 - [Compute instance group](https://registry.terraform.io/providers/yandex-cloud/yandex/latest/docs/resources/compute_instance_group).
