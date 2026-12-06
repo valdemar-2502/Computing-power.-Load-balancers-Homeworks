@@ -3,7 +3,6 @@ resource "yandex_alb_http_router" "alb-router" {
   name = "lamp-alb-router"
 }
 
-
 resource "yandex_alb_backend_group" "alb-bg" {
   name = "lamp-alb-bg"
 
